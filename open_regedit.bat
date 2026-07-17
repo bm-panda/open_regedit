@@ -1,2 +1,5 @@
-@echo off
-regedit
+﻿@echo off
+chcp 65001 >nul
+cd /d "%~dp0"
+
+start "" regedit
